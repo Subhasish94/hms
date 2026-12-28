@@ -1,0 +1,2260 @@
+{
+"users": [
+{
+"id": "U1",
+"name": "Super Admin",
+"email": "superadmin@demo.com",
+"password": "Demo@123",
+"role": "superadmin"
+},
+{
+"id": "U2",
+"name": "Hospital Admin",
+"email": "admin@demo.com",
+"password": "Demo@123",
+"role": "admin"
+},
+{
+"id": "U3",
+"name": "Dr. Anita Sen",
+"email": "doctor@demo.com",
+"password": "Demo@123",
+"role": "doctor",
+"doctorId": "D1"
+},
+{
+"id": "U4",
+"name": "Rima Das",
+"email": "reception@demo.com",
+"password": "Demo@123",
+"role": "receptionist"
+},
+{
+"id": "U5",
+"name": "Sourav Roy",
+"email": "manager@demo.com",
+"password": "Demo@123",
+"role": "manager"
+},
+{
+"id": "U6",
+"name": "Rahul Ghosh",
+"email": "patient@demo.com",
+"password": "Demo@123",
+"role": "patient",
+"patientId": "P1"
+}
+],
+"departments": [
+{
+"id": "DP1",
+"name": "Cardiology",
+"head": "Dr. Anita Sen",
+"beds": 11,
+"status": "Active"
+},
+{
+"id": "DP2",
+"name": "Orthopedics",
+"head": "Dr. Biplab Dutta",
+"beds": 8,
+"status": "Active"
+},
+{
+"id": "DP3",
+"name": "Neurology",
+"head": "Dr. Chitra Rao",
+"beds": 12,
+"status": "Active"
+},
+{
+"id": "DP4",
+"name": "Pediatrics",
+"head": "Dr. Dev Malhotra",
+"beds": 16,
+"status": "Active"
+},
+{
+"id": "DP5",
+"name": "Gynecology",
+"head": "Dr. Esha Banerjee",
+"beds": 6,
+"status": "Active"
+},
+{
+"id": "DP6",
+"name": "Dermatology",
+"head": "Dr. Farhan Ali",
+"beds": 7,
+"status": "Active"
+},
+{
+"id": "DP7",
+"name": "Radiology",
+"head": "Dr. Gita Nair",
+"beds": 19,
+"status": "Active"
+},
+{
+"id": "DP8",
+"name": "Emergency",
+"head": "Dr. Hari Menon",
+"beds": 14,
+"status": "Active"
+}
+],
+"doctors": [
+{
+"id": "D1",
+"name": "Dr. Anita Sen",
+"department": "Cardiology",
+"qualification": "MBBS, MD",
+"experience": 8,
+"fee": 1000,
+"status": "Unavailable",
+"phone": "9830000000"
+},
+{
+"id": "D2",
+"name": "Dr. Biplab Dutta",
+"department": "Orthopedics",
+"qualification": "MBBS, MD",
+"experience": 6,
+"fee": 800,
+"status": "Available",
+"phone": "9830000001"
+},
+{
+"id": "D3",
+"name": "Dr. Chitra Rao",
+"department": "Neurology",
+"qualification": "MBBS, MD",
+"experience": 6,
+"fee": 600,
+"status": "Available",
+"phone": "9830000002"
+},
+{
+"id": "D4",
+"name": "Dr. Dev Malhotra",
+"department": "Pediatrics",
+"qualification": "MBBS, MD",
+"experience": 18,
+"fee": 1200,
+"status": "Unavailable",
+"phone": "9830000003"
+},
+{
+"id": "D5",
+"name": "Dr. Esha Banerjee",
+"department": "Gynecology",
+"qualification": "MBBS, MD",
+"experience": 7,
+"fee": 800,
+"status": "Available",
+"phone": "9830000004"
+},
+{
+"id": "D6",
+"name": "Dr. Farhan Ali",
+"department": "Dermatology",
+"qualification": "MBBS, MD",
+"experience": 7,
+"fee": 1200,
+"status": "Available",
+"phone": "9830000005"
+},
+{
+"id": "D7",
+"name": "Dr. Gita Nair",
+"department": "Radiology",
+"qualification": "MBBS, MD",
+"experience": 6,
+"fee": 600,
+"status": "Unavailable",
+"phone": "9830000006"
+},
+{
+"id": "D8",
+"name": "Dr. Hari Menon",
+"department": "Emergency",
+"qualification": "MBBS, MD",
+"experience": 12,
+"fee": 600,
+"status": "Available",
+"phone": "9830000007"
+}
+],
+"patients": [
+{
+"id": "P1",
+"name": "Rahul Ghosh",
+"age": 58,
+"gender": "Male",
+"phone": "9000000000",
+"allergies": "Penicillin",
+"diagnosis": "Hypertension",
+"joined": "2026-09-28"
+},
+{
+"id": "P2",
+"name": "Priya Roy",
+"age": 45,
+"gender": "Female",
+"phone": "9000000001",
+"allergies": "Penicillin",
+"diagnosis": "Diabetes",
+"joined": "2026-10-10"
+},
+{
+"id": "P3",
+"name": "Amit Paul",
+"age": 31,
+"gender": "Male",
+"phone": "9000000002",
+"allergies": "Penicillin",
+"diagnosis": "Fever",
+"joined": "2026-02-18"
+},
+{
+"id": "P4",
+"name": "Sneha Das",
+"age": 80,
+"gender": "Male",
+"phone": "9000000003",
+"allergies": "Penicillin",
+"diagnosis": "Anemia",
+"joined": "2026-09-14"
+},
+{
+"id": "P5",
+"name": "Arjun Basu",
+"age": 67,
+"gender": "Female",
+"phone": "9000000004",
+"allergies": "Dust",
+"diagnosis": "Asthma",
+"joined": "2026-04-26"
+},
+{
+"id": "P6",
+"name": "Meera Roy",
+"age": 39,
+"gender": "Male",
+"phone": "9000000005",
+"allergies": "Dust",
+"diagnosis": "Anemia",
+"joined": "2026-06-24"
+},
+{
+"id": "P7",
+"name": "Sourav Saha",
+"age": 44,
+"gender": "Male",
+"phone": "9000000006",
+"allergies": "None",
+"diagnosis": "Back pain",
+"joined": "2026-03-25"
+},
+{
+"id": "P8",
+"name": "Anita Basu",
+"age": 27,
+"gender": "Female",
+"phone": "9000000007",
+"allergies": "None",
+"diagnosis": "Hypertension",
+"joined": "2026-02-25"
+},
+{
+"id": "P9",
+"name": "Kunal Paul",
+"age": 48,
+"gender": "Female",
+"phone": "9000000008",
+"allergies": "Dust",
+"diagnosis": "Anemia",
+"joined": "2026-10-26"
+},
+{
+"id": "P10",
+"name": "Riya Saha",
+"age": 16,
+"gender": "Male",
+"phone": "9000000009",
+"allergies": "Dust",
+"diagnosis": "Anemia",
+"joined": "2026-02-02"
+},
+{
+"id": "P11",
+"name": "Debasis Dutta",
+"age": 65,
+"gender": "Female",
+"phone": "9000000010",
+"allergies": "None",
+"diagnosis": "Fever",
+"joined": "2026-01-15"
+},
+{
+"id": "P12",
+"name": "Tania Basu",
+"age": 29,
+"gender": "Male",
+"phone": "9000000011",
+"allergies": "None",
+"diagnosis": "Hypertension",
+"joined": "2026-04-25"
+},
+{
+"id": "P13",
+"name": "Vikram Dutta",
+"age": 24,
+"gender": "Male",
+"phone": "9000000012",
+"allergies": "None",
+"diagnosis": "Back pain",
+"joined": "2026-08-03"
+},
+{
+"id": "P14",
+"name": "Pooja Roy",
+"age": 65,
+"gender": "Female",
+"phone": "9000000013",
+"allergies": "Dust",
+"diagnosis": "Fracture",
+"joined": "2026-07-28"
+},
+{
+"id": "P15",
+"name": "Sanjay Paul",
+"age": 43,
+"gender": "Female",
+"phone": "9000000014",
+"allergies": "Dust",
+"diagnosis": "Back pain",
+"joined": "2026-04-05"
+},
+{
+"id": "P16",
+"name": "Nisha Das",
+"age": 30,
+"gender": "Male",
+"phone": "9000000015",
+"allergies": "Penicillin",
+"diagnosis": "Migraine",
+"joined": "2026-01-16"
+},
+{
+"id": "P17",
+"name": "Ritwik Bose",
+"age": 31,
+"gender": "Female",
+"phone": "9000000016",
+"allergies": "Dust",
+"diagnosis": "Hypertension",
+"joined": "2026-03-14"
+},
+{
+"id": "P18",
+"name": "Ananya Paul",
+"age": 55,
+"gender": "Female",
+"phone": "9000000017",
+"allergies": "Penicillin",
+"diagnosis": "Hypertension",
+"joined": "2026-08-28"
+},
+{
+"id": "P19",
+"name": "Subir Paul",
+"age": 58,
+"gender": "Female",
+"phone": "9000000018",
+"allergies": "None",
+"diagnosis": "Back pain",
+"joined": "2026-02-16"
+},
+{
+"id": "P20",
+"name": "Mou Mitra",
+"age": 15,
+"gender": "Male",
+"phone": "9000000019",
+"allergies": "None",
+"diagnosis": "Migraine",
+"joined": "2026-08-06"
+},
+{
+"id": "P21",
+"name": "Joy Das",
+"age": 51,
+"gender": "Male",
+"phone": "9000000020",
+"allergies": "None",
+"diagnosis": "Hypertension",
+"joined": "2026-10-05"
+},
+{
+"id": "P22",
+"name": "Ishita Paul",
+"age": 20,
+"gender": "Female",
+"phone": "9000000021",
+"allergies": "None",
+"diagnosis": "Diabetes",
+"joined": "2026-04-20"
+},
+{
+"id": "P23",
+"name": "Rohan Mitra",
+"age": 27,
+"gender": "Female",
+"phone": "9000000022",
+"allergies": "Dust",
+"diagnosis": "Fever",
+"joined": "2026-08-04"
+},
+{
+"id": "P24",
+"name": "Payel Das",
+"age": 70,
+"gender": "Female",
+"phone": "9000000023",
+"allergies": "None",
+"diagnosis": "Anemia",
+"joined": "2026-05-03"
+},
+{
+"id": "P25",
+"name": "Tarun Roy",
+"age": 21,
+"gender": "Female",
+"phone": "9000000024",
+"allergies": "Dust",
+"diagnosis": "Anemia",
+"joined": "2026-03-17"
+}
+],
+"appointments": [
+{
+"id": "A1",
+"patientId": "P1",
+"doctorId": "D1",
+"date": "2026-10-07",
+"time": "16:00",
+"status": "Approved",
+"type": "Online"
+},
+{
+"id": "A2",
+"patientId": "P2",
+"doctorId": "D2",
+"date": "2026-10-25",
+"time": "16:00",
+"status": "Completed",
+"type": "Online"
+},
+{
+"id": "A3",
+"patientId": "P3",
+"doctorId": "D3",
+"date": "2026-11-17",
+"time": "11:00",
+"status": "Approved",
+"type": "Walk-in"
+},
+{
+"id": "A4",
+"patientId": "P4",
+"doctorId": "D4",
+"date": "2026-10-18",
+"time": "16:00",
+"status": "Completed",
+"type": "Online"
+},
+{
+"id": "A5",
+"patientId": "P5",
+"doctorId": "D5",
+"date": "2026-10-26",
+"time": "10:30",
+"status": "Cancelled",
+"type": "Online"
+},
+{
+"id": "A6",
+"patientId": "P6",
+"doctorId": "D6",
+"date": "2026-10-17",
+"time": "14:30",
+"status": "Completed",
+"type": "Online"
+},
+{
+"id": "A7",
+"patientId": "P7",
+"doctorId": "D7",
+"date": "2026-10-26",
+"time": "11:00",
+"status": "Cancelled",
+"type": "Walk-in"
+},
+{
+"id": "A8",
+"patientId": "P8",
+"doctorId": "D8",
+"date": "2026-10-23",
+"time": "16:00",
+"status": "Completed",
+"type": "Walk-in"
+},
+{
+"id": "A9",
+"patientId": "P9",
+"doctorId": "D1",
+"date": "2026-11-12",
+"time": "09:30",
+"status": "Approved",
+"type": "Online"
+},
+{
+"id": "A10",
+"patientId": "P10",
+"doctorId": "D2",
+"date": "2026-10-16",
+"time": "10:30",
+"status": "Completed",
+"type": "Online"
+},
+{
+"id": "A11",
+"patientId": "P11",
+"doctorId": "D3",
+"date": "2026-11-20",
+"time": "16:00",
+"status": "Pending",
+"type": "Walk-in"
+},
+{
+"id": "A12",
+"patientId": "P12",
+"doctorId": "D4",
+"date": "2026-11-26",
+"time": "09:30",
+"status": "Pending",
+"type": "Walk-in"
+},
+{
+"id": "A13",
+"patientId": "P13",
+"doctorId": "D5",
+"date": "2026-10-16",
+"time": "10:30",
+"status": "Cancelled",
+"type": "Walk-in"
+},
+{
+"id": "A14",
+"patientId": "P14",
+"doctorId": "D6",
+"date": "2026-10-26",
+"time": "14:30",
+"status": "Cancelled",
+"type": "Walk-in"
+},
+{
+"id": "A15",
+"patientId": "P15",
+"doctorId": "D7",
+"date": "2026-10-24",
+"time": "10:30",
+"status": "Approved",
+"type": "Online"
+},
+{
+"id": "A16",
+"patientId": "P16",
+"doctorId": "D8",
+"date": "2026-10-05",
+"time": "16:00",
+"status": "Cancelled",
+"type": "Online"
+},
+{
+"id": "A17",
+"patientId": "P17",
+"doctorId": "D1",
+"date": "2026-11-22",
+"time": "11:00",
+"status": "Approved",
+"type": "Online"
+},
+{
+"id": "A18",
+"patientId": "P18",
+"doctorId": "D2",
+"date": "2026-10-01",
+"time": "09:30",
+"status": "Approved",
+"type": "Walk-in"
+},
+{
+"id": "A19",
+"patientId": "P19",
+"doctorId": "D3",
+"date": "2026-10-27",
+"time": "10:30",
+"status": "Pending",
+"type": "Walk-in"
+},
+{
+"id": "A20",
+"patientId": "P20",
+"doctorId": "D4",
+"date": "2026-10-10",
+"time": "16:00",
+"status": "Approved",
+"type": "Walk-in"
+},
+{
+"id": "A21",
+"patientId": "P21",
+"doctorId": "D5",
+"date": "2026-11-18",
+"time": "14:30",
+"status": "Approved",
+"type": "Online"
+},
+{
+"id": "A22",
+"patientId": "P22",
+"doctorId": "D6",
+"date": "2026-11-15",
+"time": "16:00",
+"status": "Cancelled",
+"type": "Online"
+},
+{
+"id": "A23",
+"patientId": "P23",
+"doctorId": "D7",
+"date": "2026-10-17",
+"time": "16:00",
+"status": "Pending",
+"type": "Walk-in"
+},
+{
+"id": "A24",
+"patientId": "P24",
+"doctorId": "D8",
+"date": "2026-10-20",
+"time": "09:30",
+"status": "Approved",
+"type": "Online"
+},
+{
+"id": "A25",
+"patientId": "P25",
+"doctorId": "D1",
+"date": "2026-10-16",
+"time": "16:00",
+"status": "Pending",
+"type": "Online"
+},
+{
+"id": "A26",
+"patientId": "P1",
+"doctorId": "D2",
+"date": "2026-11-22",
+"time": "16:00",
+"status": "Cancelled",
+"type": "Online"
+},
+{
+"id": "A27",
+"patientId": "P2",
+"doctorId": "D3",
+"date": "2026-10-08",
+"time": "10:30",
+"status": "Completed",
+"type": "Online"
+},
+{
+"id": "A28",
+"patientId": "P3",
+"doctorId": "D4",
+"date": "2026-10-17",
+"time": "14:30",
+"status": "Pending",
+"type": "Online"
+},
+{
+"id": "A29",
+"patientId": "P4",
+"doctorId": "D5",
+"date": "2026-11-11",
+"time": "16:00",
+"status": "Approved",
+"type": "Walk-in"
+},
+{
+"id": "A30",
+"patientId": "P5",
+"doctorId": "D6",
+"date": "2026-11-17",
+"time": "16:00",
+"status": "Cancelled",
+"type": "Online"
+},
+{
+"id": "A31",
+"patientId": "P6",
+"doctorId": "D7",
+"date": "2026-11-18",
+"time": "10:30",
+"status": "Cancelled",
+"type": "Online"
+},
+{
+"id": "A32",
+"patientId": "P7",
+"doctorId": "D8",
+"date": "2026-11-04",
+"time": "14:30",
+"status": "Cancelled",
+"type": "Walk-in"
+},
+{
+"id": "A33",
+"patientId": "P8",
+"doctorId": "D1",
+"date": "2026-10-22",
+"time": "10:30",
+"status": "Cancelled",
+"type": "Online"
+},
+{
+"id": "A34",
+"patientId": "P9",
+"doctorId": "D2",
+"date": "2026-10-22",
+"time": "11:00",
+"status": "Pending",
+"type": "Online"
+},
+{
+"id": "A35",
+"patientId": "P10",
+"doctorId": "D3",
+"date": "2026-11-05",
+"time": "11:00",
+"status": "Approved",
+"type": "Walk-in"
+},
+{
+"id": "A36",
+"patientId": "P11",
+"doctorId": "D4",
+"date": "2026-10-24",
+"time": "09:30",
+"status": "Cancelled",
+"type": "Walk-in"
+},
+{
+"id": "A37",
+"patientId": "P12",
+"doctorId": "D5",
+"date": "2026-10-22",
+"time": "10:30",
+"status": "Approved",
+"type": "Walk-in"
+},
+{
+"id": "A38",
+"patientId": "P13",
+"doctorId": "D6",
+"date": "2026-11-11",
+"time": "14:30",
+"status": "Approved",
+"type": "Walk-in"
+},
+{
+"id": "A39",
+"patientId": "P14",
+"doctorId": "D7",
+"date": "2026-11-03",
+"time": "11:00",
+"status": "Pending",
+"type": "Walk-in"
+},
+{
+"id": "A40",
+"patientId": "P15",
+"doctorId": "D8",
+"date": "2026-11-15",
+"time": "09:30",
+"status": "Cancelled",
+"type": "Walk-in"
+}
+],
+"prescriptions": [
+{
+"id": "RX1",
+"patientId": "P1",
+"doctorId": "D1",
+"diagnosis": "Asthma",
+"medicine": "Metformin 500mg",
+"dosage": "1 tab",
+"frequency": "1-0-1",
+"duration": "5 days",
+"followUp": "2026-11-13"
+},
+{
+"id": "RX2",
+"patientId": "P2",
+"doctorId": "D2",
+"diagnosis": "Diabetes",
+"medicine": "Pantoprazole 40mg",
+"dosage": "1 tab",
+"frequency": "1-1-1",
+"duration": "5 days",
+"followUp": "2026-11-15"
+},
+{
+"id": "RX3",
+"patientId": "P3",
+"doctorId": "D3",
+"diagnosis": "Asthma",
+"medicine": "Paracetamol 650mg",
+"dosage": "1 tab",
+"frequency": "1-1-1",
+"duration": "30 days",
+"followUp": "2026-11-18"
+},
+{
+"id": "RX4",
+"patientId": "P4",
+"doctorId": "D4",
+"diagnosis": "Back pain",
+"medicine": "Paracetamol 650mg",
+"dosage": "1 tab",
+"frequency": "0-0-1",
+"duration": "30 days",
+"followUp": "2026-11-28"
+},
+{
+"id": "RX5",
+"patientId": "P5",
+"doctorId": "D5",
+"diagnosis": "Anemia",
+"medicine": "Cetirizine 10mg",
+"dosage": "1 tab",
+"frequency": "1-0-1",
+"duration": "10 days",
+"followUp": "2026-11-11"
+},
+{
+"id": "RX6",
+"patientId": "P6",
+"doctorId": "D6",
+"diagnosis": "Fracture",
+"medicine": "Atorvastatin 10mg",
+"dosage": "1 tab",
+"frequency": "1-0-1",
+"duration": "10 days",
+"followUp": "2026-11-10"
+},
+{
+"id": "RX7",
+"patientId": "P7",
+"doctorId": "D7",
+"diagnosis": "Diabetes",
+"medicine": "Pantoprazole 40mg",
+"dosage": "1 tab",
+"frequency": "1-0-1",
+"duration": "30 days",
+"followUp": "2026-11-17"
+},
+{
+"id": "RX8",
+"patientId": "P8",
+"doctorId": "D8",
+"diagnosis": "Diabetes",
+"medicine": "Pantoprazole 40mg",
+"dosage": "1 tab",
+"frequency": "1-0-1",
+"duration": "10 days",
+"followUp": "2026-11-10"
+},
+{
+"id": "RX9",
+"patientId": "P9",
+"doctorId": "D1",
+"diagnosis": "Fever",
+"medicine": "Atorvastatin 10mg",
+"dosage": "1 tab",
+"frequency": "1-1-1",
+"duration": "30 days",
+"followUp": "2026-11-14"
+},
+{
+"id": "RX10",
+"patientId": "P10",
+"doctorId": "D2",
+"diagnosis": "Hypertension",
+"medicine": "Azithromycin 500mg",
+"dosage": "1 tab",
+"frequency": "1-0-1",
+"duration": "5 days",
+"followUp": "2026-11-18"
+},
+{
+"id": "RX11",
+"patientId": "P11",
+"doctorId": "D3",
+"diagnosis": "Hypertension",
+"medicine": "Paracetamol 650mg",
+"dosage": "1 tab",
+"frequency": "1-0-1",
+"duration": "10 days",
+"followUp": "2026-11-19"
+},
+{
+"id": "RX12",
+"patientId": "P12",
+"doctorId": "D4",
+"diagnosis": "Migraine",
+"medicine": "Pantoprazole 40mg",
+"dosage": "1 tab",
+"frequency": "1-1-1",
+"duration": "30 days",
+"followUp": "2026-11-15"
+},
+{
+"id": "RX13",
+"patientId": "P13",
+"doctorId": "D5",
+"diagnosis": "Asthma",
+"medicine": "Cetirizine 10mg",
+"dosage": "1 tab",
+"frequency": "1-0-1",
+"duration": "10 days",
+"followUp": "2026-11-11"
+},
+{
+"id": "RX14",
+"patientId": "P14",
+"doctorId": "D6",
+"diagnosis": "Hypertension",
+"medicine": "Amlodipine 5mg",
+"dosage": "1 tab",
+"frequency": "0-0-1",
+"duration": "30 days",
+"followUp": "2026-11-27"
+},
+{
+"id": "RX15",
+"patientId": "P15",
+"doctorId": "D7",
+"diagnosis": "Migraine",
+"medicine": "Salbutamol Inhaler",
+"dosage": "1 tab",
+"frequency": "1-0-1",
+"duration": "10 days",
+"followUp": "2026-11-13"
+},
+{
+"id": "RX16",
+"patientId": "P16",
+"doctorId": "D8",
+"diagnosis": "Back pain",
+"medicine": "Salbutamol Inhaler",
+"dosage": "1 tab",
+"frequency": "0-0-1",
+"duration": "10 days",
+"followUp": "2026-11-26"
+},
+{
+"id": "RX17",
+"patientId": "P17",
+"doctorId": "D1",
+"diagnosis": "Asthma",
+"medicine": "Azithromycin 500mg",
+"dosage": "1 tab",
+"frequency": "1-0-1",
+"duration": "10 days",
+"followUp": "2026-11-16"
+},
+{
+"id": "RX18",
+"patientId": "P18",
+"doctorId": "D2",
+"diagnosis": "Fracture",
+"medicine": "Atorvastatin 10mg",
+"dosage": "1 tab",
+"frequency": "1-1-1",
+"duration": "5 days",
+"followUp": "2026-11-14"
+},
+{
+"id": "RX19",
+"patientId": "P19",
+"doctorId": "D3",
+"diagnosis": "Hypertension",
+"medicine": "Metformin 500mg",
+"dosage": "1 tab",
+"frequency": "0-0-1",
+"duration": "30 days",
+"followUp": "2026-11-18"
+},
+{
+"id": "RX20",
+"patientId": "P20",
+"doctorId": "D4",
+"diagnosis": "Back pain",
+"medicine": "Paracetamol 650mg",
+"dosage": "1 tab",
+"frequency": "1-0-1",
+"duration": "5 days",
+"followUp": "2026-11-22"
+}
+],
+"medicines": [
+{
+"id": "M1",
+"name": "Amlodipine 5mg",
+"generic": "Amlodipine",
+"category": "Inhaler",
+"batch": "B1000",
+"expiry": "2026-11-28",
+"stock": 80,
+"buyPrice": 40,
+"sellPrice": 36,
+"supplier": "HealthDist Ltd"
+},
+{
+"id": "M2",
+"name": "Metformin 500mg",
+"generic": "Metformin",
+"category": "Tablet",
+"batch": "B1001",
+"expiry": "2027-08-28",
+"stock": 12,
+"buyPrice": 12,
+"sellPrice": 39,
+"supplier": "HealthDist Ltd"
+},
+{
+"id": "M3",
+"name": "Paracetamol 650mg",
+"generic": "Paracetamol",
+"category": "Tablet",
+"batch": "B1002",
+"expiry": "2027-05-28",
+"stock": 80,
+"buyPrice": 23,
+"sellPrice": 75,
+"supplier": "HealthDist Ltd"
+},
+{
+"id": "M4",
+"name": "Azithromycin 500mg",
+"generic": "Azithromycin",
+"category": "Tablet",
+"batch": "B1003",
+"expiry": "2026-01-28",
+"stock": 80,
+"buyPrice": 15,
+"sellPrice": 50,
+"supplier": "MediSupply Co"
+},
+{
+"id": "M5",
+"name": "Pantoprazole 40mg",
+"generic": "Pantoprazole",
+"category": "Tablet",
+"batch": "B1004",
+"expiry": "2027-06-28",
+"stock": 150,
+"buyPrice": 7,
+"sellPrice": 65,
+"supplier": "HealthDist Ltd"
+},
+{
+"id": "M6",
+"name": "Cetirizine 10mg",
+"generic": "Cetirizine",
+"category": "Inhaler",
+"batch": "B1005",
+"expiry": "2027-11-28",
+"stock": 12,
+"buyPrice": 17,
+"sellPrice": 69,
+"supplier": "MediSupply Co"
+},
+{
+"id": "M7",
+"name": "Atorvastatin 10mg",
+"generic": "Atorvastatin",
+"category": "Tablet",
+"batch": "B1006",
+"expiry": "2026-05-28",
+"stock": 4,
+"buyPrice": 11,
+"sellPrice": 56,
+"supplier": "MediSupply Co"
+},
+{
+"id": "M8",
+"name": "Salbutamol Inhaler",
+"generic": "Salbutamol",
+"category": "Syrup",
+"batch": "B1007",
+"expiry": "2027-01-28",
+"stock": 80,
+"buyPrice": 21,
+"sellPrice": 34,
+"supplier": "MediSupply Co"
+},
+{
+"id": "M9",
+"name": "Amlodipine 5mg",
+"generic": "Amlodipine",
+"category": "Inhaler",
+"batch": "B1008",
+"expiry": "2027-09-28",
+"stock": 12,
+"buyPrice": 44,
+"sellPrice": 54,
+"supplier": "HealthDist Ltd"
+},
+{
+"id": "M10",
+"name": "Metformin 500mg",
+"generic": "Metformin",
+"category": "Inhaler",
+"batch": "B1009",
+"expiry": "2026-08-28",
+"stock": 12,
+"buyPrice": 20,
+"sellPrice": 23,
+"supplier": "MediSupply Co"
+},
+{
+"id": "M11",
+"name": "Paracetamol 650mg",
+"generic": "Paracetamol",
+"category": "Inhaler",
+"batch": "B1010",
+"expiry": "2027-09-28",
+"stock": 150,
+"buyPrice": 48,
+"sellPrice": 69,
+"supplier": "MediSupply Co"
+},
+{
+"id": "M12",
+"name": "Azithromycin 500mg",
+"generic": "Azithromycin",
+"category": "Inhaler",
+"batch": "B1011",
+"expiry": "2027-09-28",
+"stock": 300,
+"buyPrice": 3,
+"sellPrice": 79,
+"supplier": "MediSupply Co"
+},
+{
+"id": "M13",
+"name": "Pantoprazole 40mg",
+"generic": "Pantoprazole",
+"category": "Tablet",
+"batch": "B1012",
+"expiry": "2026-01-28",
+"stock": 4,
+"buyPrice": 10,
+"sellPrice": 51,
+"supplier": "MediSupply Co"
+},
+{
+"id": "M14",
+"name": "Cetirizine 10mg",
+"generic": "Cetirizine",
+"category": "Syrup",
+"batch": "B1013",
+"expiry": "2027-08-28",
+"stock": 300,
+"buyPrice": 5,
+"sellPrice": 7,
+"supplier": "MediSupply Co"
+},
+{
+"id": "M15",
+"name": "Atorvastatin 10mg",
+"generic": "Atorvastatin",
+"category": "Syrup",
+"batch": "B1014",
+"expiry": "2027-05-28",
+"stock": 4,
+"buyPrice": 31,
+"sellPrice": 13,
+"supplier": "MediSupply Co"
+},
+{
+"id": "M16",
+"name": "Salbutamol Inhaler",
+"generic": "Salbutamol",
+"category": "Inhaler",
+"batch": "B1015",
+"expiry": "2026-09-28",
+"stock": 4,
+"buyPrice": 49,
+"sellPrice": 65,
+"supplier": "HealthDist Ltd"
+}
+],
+"invoices": [
+{
+"id": "INV1",
+"patientId": "P1",
+"description": "Consultation",
+"amount": 3200,
+"discount": 0,
+"method": "UPI",
+"status": "Paid",
+"date": "2026-06-24"
+},
+{
+"id": "INV2",
+"patientId": "P2",
+"description": "Pharmacy",
+"amount": 5400,
+"discount": 0,
+"method": "Cash",
+"status": "Partial",
+"date": "2026-10-10"
+},
+{
+"id": "INV3",
+"patientId": "P3",
+"description": "Consultation",
+"amount": 12000,
+"discount": 100,
+"method": "UPI",
+"status": "Paid",
+"date": "2026-05-20"
+},
+{
+"id": "INV4",
+"patientId": "P4",
+"description": "Lab tests",
+"amount": 3200,
+"discount": 0,
+"method": "UPI",
+"status": "Unpaid",
+"date": "2026-09-19"
+},
+{
+"id": "INV5",
+"patientId": "P5",
+"description": "Lab tests",
+"amount": 800,
+"discount": 0,
+"method": "Cash",
+"status": "Partial",
+"date": "2026-07-22"
+},
+{
+"id": "INV6",
+"patientId": "P6",
+"description": "Consultation",
+"amount": 1500,
+"discount": 100,
+"method": "Card",
+"status": "Unpaid",
+"date": "2026-10-17"
+},
+{
+"id": "INV7",
+"patientId": "P7",
+"description": "Room charges",
+"amount": 5400,
+"discount": 0,
+"method": "Card",
+"status": "Paid",
+"date": "2026-09-07"
+},
+{
+"id": "INV8",
+"patientId": "P8",
+"description": "Room charges",
+"amount": 800,
+"discount": 0,
+"method": "Cash",
+"status": "Unpaid",
+"date": "2026-08-03"
+},
+{
+"id": "INV9",
+"patientId": "P9",
+"description": "Pharmacy",
+"amount": 3200,
+"discount": 0,
+"method": "Cash",
+"status": "Paid",
+"date": "2026-05-19"
+},
+{
+"id": "INV10",
+"patientId": "P10",
+"description": "Consultation",
+"amount": 1500,
+"discount": 100,
+"method": "UPI",
+"status": "Unpaid",
+"date": "2026-07-05"
+},
+{
+"id": "INV11",
+"patientId": "P11",
+"description": "Room charges",
+"amount": 800,
+"discount": 100,
+"method": "Card",
+"status": "Paid",
+"date": "2026-08-16"
+},
+{
+"id": "INV12",
+"patientId": "P12",
+"description": "Pharmacy",
+"amount": 800,
+"discount": 0,
+"method": "Cash",
+"status": "Partial",
+"date": "2026-10-15"
+},
+{
+"id": "INV13",
+"patientId": "P13",
+"description": "Pharmacy",
+"amount": 3200,
+"discount": 100,
+"method": "Cash",
+"status": "Partial",
+"date": "2026-07-13"
+},
+{
+"id": "INV14",
+"patientId": "P14",
+"description": "Room charges",
+"amount": 800,
+"discount": 0,
+"method": "Cash",
+"status": "Unpaid",
+"date": "2026-07-27"
+},
+{
+"id": "INV15",
+"patientId": "P15",
+"description": "Pharmacy",
+"amount": 800,
+"discount": 0,
+"method": "UPI",
+"status": "Paid",
+"date": "2026-10-10"
+},
+{
+"id": "INV16",
+"patientId": "P16",
+"description": "Room charges",
+"amount": 3200,
+"discount": 0,
+"method": "Card",
+"status": "Partial",
+"date": "2026-09-03"
+},
+{
+"id": "INV17",
+"patientId": "P17",
+"description": "Room charges",
+"amount": 5400,
+"discount": 0,
+"method": "Cash",
+"status": "Unpaid",
+"date": "2026-05-02"
+},
+{
+"id": "INV18",
+"patientId": "P18",
+"description": "Room charges",
+"amount": 1500,
+"discount": 0,
+"method": "Card",
+"status": "Partial",
+"date": "2026-09-11"
+},
+{
+"id": "INV19",
+"patientId": "P19",
+"description": "Lab tests",
+"amount": 3200,
+"discount": 0,
+"method": "Cash",
+"status": "Partial",
+"date": "2026-09-18"
+},
+{
+"id": "INV20",
+"patientId": "P20",
+"description": "Lab tests",
+"amount": 800,
+"discount": 0,
+"method": "UPI",
+"status": "Partial",
+"date": "2026-08-20"
+},
+{
+"id": "INV21",
+"patientId": "P21",
+"description": "Lab tests",
+"amount": 3200,
+"discount": 0,
+"method": "Cash",
+"status": "Paid",
+"date": "2026-06-16"
+},
+{
+"id": "INV22",
+"patientId": "P22",
+"description": "Pharmacy",
+"amount": 3200,
+"discount": 0,
+"method": "Card",
+"status": "Unpaid",
+"date": "2026-10-24"
+},
+{
+"id": "INV23",
+"patientId": "P23",
+"description": "Room charges",
+"amount": 5400,
+"discount": 100,
+"method": "Cash",
+"status": "Unpaid",
+"date": "2026-08-18"
+},
+{
+"id": "INV24",
+"patientId": "P24",
+"description": "Pharmacy",
+"amount": 800,
+"discount": 0,
+"method": "UPI",
+"status": "Paid",
+"date": "2026-05-07"
+},
+{
+"id": "INV25",
+"patientId": "P25",
+"description": "Pharmacy",
+"amount": 12000,
+"discount": 0,
+"method": "Card",
+"status": "Unpaid",
+"date": "2026-08-14"
+},
+{
+"id": "INV26",
+"patientId": "P1",
+"description": "Lab tests",
+"amount": 12000,
+"discount": 0,
+"method": "Cash",
+"status": "Paid",
+"date": "2026-06-11"
+},
+{
+"id": "INV27",
+"patientId": "P2",
+"description": "Consultation",
+"amount": 3200,
+"discount": 0,
+"method": "Card",
+"status": "Unpaid",
+"date": "2026-09-07"
+},
+{
+"id": "INV28",
+"patientId": "P3",
+"description": "Consultation",
+"amount": 5400,
+"discount": 0,
+"method": "Card",
+"status": "Paid",
+"date": "2026-08-09"
+},
+{
+"id": "INV29",
+"patientId": "P4",
+"description": "Room charges",
+"amount": 800,
+"discount": 0,
+"method": "Card",
+"status": "Unpaid",
+"date": "2026-06-22"
+},
+{
+"id": "INV30",
+"patientId": "P5",
+"description": "Lab tests",
+"amount": 800,
+"discount": 0,
+"method": "Cash",
+"status": "Partial",
+"date": "2026-08-21"
+}
+],
+"beds": [
+{
+"id": "BED1",
+"type": "General",
+"ward": "General Ward",
+"status": "Occupied",
+"patientId": "P11"
+},
+{
+"id": "BED2",
+"type": "General",
+"ward": "General Ward",
+"status": "Available",
+"patientId": ""
+},
+{
+"id": "BED3",
+"type": "General",
+"ward": "General Ward",
+"status": "Available",
+"patientId": ""
+},
+{
+"id": "BED4",
+"type": "General",
+"ward": "General Ward",
+"status": "Occupied",
+"patientId": "P3"
+},
+{
+"id": "BED5",
+"type": "General",
+"ward": "General Ward",
+"status": "Occupied",
+"patientId": "P17"
+},
+{
+"id": "BED6",
+"type": "General",
+"ward": "General Ward",
+"status": "Available",
+"patientId": ""
+},
+{
+"id": "BED7",
+"type": "General",
+"ward": "General Ward",
+"status": "Occupied",
+"patientId": "P4"
+},
+{
+"id": "BED8",
+"type": "General",
+"ward": "General Ward",
+"status": "Occupied",
+"patientId": "P18"
+},
+{
+"id": "BED9",
+"type": "General",
+"ward": "General Ward",
+"status": "Available",
+"patientId": ""
+},
+{
+"id": "BED10",
+"type": "General",
+"ward": "General Ward",
+"status": "Available",
+"patientId": ""
+},
+{
+"id": "BED11",
+"type": "General",
+"ward": "General Ward",
+"status": "Occupied",
+"patientId": "P5"
+},
+{
+"id": "BED12",
+"type": "General",
+"ward": "General Ward",
+"status": "Occupied",
+"patientId": "P6"
+},
+{
+"id": "BED13",
+"type": "Private",
+"ward": "Private Ward",
+"status": "Available",
+"patientId": ""
+},
+{
+"id": "BED14",
+"type": "Private",
+"ward": "Private Ward",
+"status": "Available",
+"patientId": ""
+},
+{
+"id": "BED15",
+"type": "Private",
+"ward": "Private Ward",
+"status": "Available",
+"patientId": ""
+},
+{
+"id": "BED16",
+"type": "Private",
+"ward": "Private Ward",
+"status": "Available",
+"patientId": ""
+},
+{
+"id": "BED17",
+"type": "Emergency",
+"ward": "Emergency Ward",
+"status": "Available",
+"patientId": ""
+},
+{
+"id": "BED18",
+"type": "Emergency",
+"ward": "Emergency Ward",
+"status": "Available",
+"patientId": ""
+},
+{
+"id": "BED19",
+"type": "ICU",
+"ward": "ICU Ward",
+"status": "Occupied",
+"patientId": "P19"
+},
+{
+"id": "BED20",
+"type": "ICU",
+"ward": "ICU Ward",
+"status": "Available",
+"patientId": ""
+},
+{
+"id": "BED21",
+"type": "ICU",
+"ward": "ICU Ward",
+"status": "Occupied",
+"patientId": "P6"
+},
+{
+"id": "BED22",
+"type": "ICU",
+"ward": "ICU Ward",
+"status": "Occupied",
+"patientId": "P3"
+},
+{
+"id": "BED23",
+"type": "ICU",
+"ward": "ICU Ward",
+"status": "Available",
+"patientId": ""
+},
+{
+"id": "BED24",
+"type": "ICU",
+"ward": "ICU Ward",
+"status": "Occupied",
+"patientId": "P6"
+}
+],
+"staff": [
+{
+"id": "S1",
+"name": "Debasis Dutta",
+"designation": "Nurse",
+"department": "Radiology",
+"phone": "9700000000",
+"shift": "Night",
+"status": "Active"
+},
+{
+"id": "S2",
+"name": "Tania Das",
+"designation": "Technician",
+"department": "Orthopedics",
+"phone": "9700000001",
+"shift": "Morning",
+"status": "Active"
+},
+{
+"id": "S3",
+"name": "Vikram Dutta",
+"designation": "Pharmacist",
+"department": "Pediatrics",
+"phone": "9700000002",
+"shift": "Evening",
+"status": "Active"
+},
+{
+"id": "S4",
+"name": "Pooja Dutta",
+"designation": "Receptionist",
+"department": "Pediatrics",
+"phone": "9700000003",
+"shift": "Night",
+"status": "Active"
+},
+{
+"id": "S5",
+"name": "Sanjay Ghosh",
+"designation": "Cleaner",
+"department": "Cardiology",
+"phone": "9700000004",
+"shift": "Night",
+"status": "Active"
+},
+{
+"id": "S6",
+"name": "Nisha Dutta",
+"designation": "Lab Assistant",
+"department": "Emergency",
+"phone": "9700000005",
+"shift": "Evening",
+"status": "Active"
+},
+{
+"id": "S7",
+"name": "Ritwik Basu",
+"designation": "Nurse",
+"department": "Pediatrics",
+"phone": "9700000006",
+"shift": "Evening",
+"status": "Active"
+},
+{
+"id": "S8",
+"name": "Ananya Paul",
+"designation": "Technician",
+"department": "Pediatrics",
+"phone": "9700000007",
+"shift": "Night",
+"status": "Active"
+},
+{
+"id": "S9",
+"name": "Subir Sen",
+"designation": "Pharmacist",
+"department": "Cardiology",
+"phone": "9700000008",
+"shift": "Evening",
+"status": "Active"
+},
+{
+"id": "S10",
+"name": "Mou Dutta",
+"designation": "Receptionist",
+"department": "Cardiology",
+"phone": "9700000009",
+"shift": "Morning",
+"status": "Active"
+},
+{
+"id": "S11",
+"name": "Joy Sen",
+"designation": "Cleaner",
+"department": "Emergency",
+"phone": "9700000010",
+"shift": "Night",
+"status": "Active"
+},
+{
+"id": "S12",
+"name": "Ishita Mitra",
+"designation": "Lab Assistant",
+"department": "Orthopedics",
+"phone": "9700000011",
+"shift": "Evening",
+"status": "Active"
+}
+],
+"attendance": [
+{
+"id": "AT1",
+"staffId": "S1",
+"date": "2026-11-01",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Absent"
+},
+{
+"id": "AT2",
+"staffId": "S2",
+"date": "2026-11-01",
+"checkIn": "09:02",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT3",
+"staffId": "S3",
+"date": "2026-11-01",
+"checkIn": "09:02",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT4",
+"staffId": "S4",
+"date": "2026-11-01",
+"checkIn": "09:40",
+"checkOut": "17:00",
+"status": "Late"
+},
+{
+"id": "AT5",
+"staffId": "S5",
+"date": "2026-11-01",
+"checkIn": "09:40",
+"checkOut": "17:00",
+"status": "Absent"
+},
+{
+"id": "AT6",
+"staffId": "S6",
+"date": "2026-11-01",
+"checkIn": "09:02",
+"checkOut": "17:00",
+"status": "Absent"
+},
+{
+"id": "AT7",
+"staffId": "S7",
+"date": "2026-11-01",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT8",
+"staffId": "S8",
+"date": "2026-11-01",
+"checkIn": "09:02",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT9",
+"staffId": "S9",
+"date": "2026-11-01",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Absent"
+},
+{
+"id": "AT10",
+"staffId": "S10",
+"date": "2026-11-01",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Late"
+},
+{
+"id": "AT11",
+"staffId": "S11",
+"date": "2026-11-01",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT12",
+"staffId": "S12",
+"date": "2026-11-01",
+"checkIn": "09:02",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT13",
+"staffId": "S1",
+"date": "2026-11-02",
+"checkIn": "09:02",
+"checkOut": "17:00",
+"status": "Late"
+},
+{
+"id": "AT14",
+"staffId": "S2",
+"date": "2026-11-02",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Absent"
+},
+{
+"id": "AT15",
+"staffId": "S3",
+"date": "2026-11-02",
+"checkIn": "09:40",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT16",
+"staffId": "S4",
+"date": "2026-11-02",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Absent"
+},
+{
+"id": "AT17",
+"staffId": "S5",
+"date": "2026-11-02",
+"checkIn": "09:02",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT18",
+"staffId": "S6",
+"date": "2026-11-02",
+"checkIn": "09:40",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT19",
+"staffId": "S7",
+"date": "2026-11-02",
+"checkIn": "09:02",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT20",
+"staffId": "S8",
+"date": "2026-11-02",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT21",
+"staffId": "S9",
+"date": "2026-11-02",
+"checkIn": "09:40",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT22",
+"staffId": "S10",
+"date": "2026-11-02",
+"checkIn": "09:02",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT23",
+"staffId": "S11",
+"date": "2026-11-02",
+"checkIn": "09:40",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT24",
+"staffId": "S12",
+"date": "2026-11-02",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Absent"
+},
+{
+"id": "AT25",
+"staffId": "S1",
+"date": "2026-11-03",
+"checkIn": "09:02",
+"checkOut": "17:00",
+"status": "Late"
+},
+{
+"id": "AT26",
+"staffId": "S2",
+"date": "2026-11-03",
+"checkIn": "09:40",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT27",
+"staffId": "S3",
+"date": "2026-11-03",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT28",
+"staffId": "S4",
+"date": "2026-11-03",
+"checkIn": "09:02",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT29",
+"staffId": "S5",
+"date": "2026-11-03",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Absent"
+},
+{
+"id": "AT30",
+"staffId": "S6",
+"date": "2026-11-03",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Late"
+},
+{
+"id": "AT31",
+"staffId": "S7",
+"date": "2026-11-03",
+"checkIn": "09:40",
+"checkOut": "17:00",
+"status": "Absent"
+},
+{
+"id": "AT32",
+"staffId": "S8",
+"date": "2026-11-03",
+"checkIn": "09:02",
+"checkOut": "17:00",
+"status": "Late"
+},
+{
+"id": "AT33",
+"staffId": "S9",
+"date": "2026-11-03",
+"checkIn": "09:02",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT34",
+"staffId": "S10",
+"date": "2026-11-03",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Present"
+},
+{
+"id": "AT35",
+"staffId": "S11",
+"date": "2026-11-03",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Late"
+},
+{
+"id": "AT36",
+"staffId": "S12",
+"date": "2026-11-03",
+"checkIn": "08:55",
+"checkOut": "17:00",
+"status": "Late"
+}
+],
+"payroll": [
+{
+"id": "PY1",
+"staffId": "S1",
+"month": "2026-10",
+"basic": 25000,
+"allowances": 3000,
+"bonus": 0,
+"overtime": 900,
+"deductions": 500,
+"net": 28400,
+"status": "Unpaid"
+},
+{
+"id": "PY2",
+"staffId": "S2",
+"month": "2026-10",
+"basic": 25000,
+"allowances": 3000,
+"bonus": 1000,
+"overtime": 500,
+"deductions": 500,
+"net": 29000,
+"status": "Paid"
+},
+{
+"id": "PY3",
+"staffId": "S3",
+"month": "2026-10",
+"basic": 32000,
+"allowances": 3000,
+"bonus": 1000,
+"overtime": 0,
+"deductions": 1200,
+"net": 34800,
+"status": "Unpaid"
+},
+{
+"id": "PY4",
+"staffId": "S4",
+"month": "2026-10",
+"basic": 18000,
+"allowances": 3000,
+"bonus": 1000,
+"overtime": 500,
+"deductions": 1200,
+"net": 21300,
+"status": "Paid"
+},
+{
+"id": "PY5",
+"staffId": "S5",
+"month": "2026-10",
+"basic": 32000,
+"allowances": 3000,
+"bonus": 1000,
+"overtime": 0,
+"deductions": 1200,
+"net": 34800,
+"status": "Paid"
+},
+{
+"id": "PY6",
+"staffId": "S6",
+"month": "2026-10",
+"basic": 25000,
+"allowances": 3000,
+"bonus": 0,
+"overtime": 500,
+"deductions": 500,
+"net": 28000,
+"status": "Paid"
+},
+{
+"id": "PY7",
+"staffId": "S7",
+"month": "2026-10",
+"basic": 25000,
+"allowances": 3000,
+"bonus": 0,
+"overtime": 900,
+"deductions": 500,
+"net": 28400,
+"status": "Unpaid"
+},
+{
+"id": "PY8",
+"staffId": "S8",
+"month": "2026-10",
+"basic": 25000,
+"allowances": 3000,
+"bonus": 1000,
+"overtime": 500,
+"deductions": 500,
+"net": 29000,
+"status": "Unpaid"
+},
+{
+"id": "PY9",
+"staffId": "S9",
+"month": "2026-10",
+"basic": 32000,
+"allowances": 3000,
+"bonus": 1000,
+"overtime": 500,
+"deductions": 1200,
+"net": 35300,
+"status": "Paid"
+},
+{
+"id": "PY10",
+"staffId": "S10",
+"month": "2026-10",
+"basic": 32000,
+"allowances": 3000,
+"bonus": 0,
+"overtime": 0,
+"deductions": 500,
+"net": 34500,
+"status": "Paid"
+},
+{
+"id": "PY11",
+"staffId": "S11",
+"month": "2026-10",
+"basic": 25000,
+"allowances": 3000,
+"bonus": 1000,
+"overtime": 500,
+"deductions": 1200,
+"net": 28300,
+"status": "Unpaid"
+},
+{
+"id": "PY12",
+"staffId": "S12",
+"month": "2026-10",
+"basic": 25000,
+"allowances": 3000,
+"bonus": 0,
+"overtime": 500,
+"deductions": 500,
+"net": 28000,
+"status": "Paid"
+}
+],
+"notifications": [
+{
+"id": "N1",
+"title": "Low stock",
+"message": "Several medicines are below minimum stock.",
+"date": "2026-11-04",
+"status": "New"
+},
+{
+"id": "N2",
+"title": "ICU alert",
+"message": "Simulated ICU alert on bed 31.",
+"date": "2026-11-04",
+"status": "New"
+},
+{
+"id": "N3",
+"title": "Payroll",
+"message": "October payroll awaiting approval.",
+"date": "2026-11-04",
+"status": "New"
+}
+],
+"messages": []
+}
